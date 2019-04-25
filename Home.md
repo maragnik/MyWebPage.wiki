@@ -1,2 +1,2 @@
-[google](www.google.com)Welcome to the MyWebPage wiki!
+[google](page1)Welcome to the MyWebPage wiki!
 This is my firs attempt to build a personal webpage
